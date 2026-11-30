@@ -36,10 +36,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-krakow",
     city: "Kraków",
     areaStatus: "priorytet",
-    metaTitle: "Detailing i kodowanie samochodowe Kraków",
+    metaTitle: "Kodowanie BMW i CarPlay Kraków",
     metaDescription:
-      "Kodowanie samochodowe i mycie detailingowe w Krakowie — dojazd do klienta. Sprawdź ofertę ADMIC GARAGE.",
-    heroTitle: "Detailing i kodowanie samochodowe w Krakowie",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Krakowie. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Krakowie",
     heroSubtitle: "Kraków i okolice to nasz priorytet — obsługujemy tu klientów z dojazdem pod wskazany adres.",
     intro: [
       "Jeśli szukasz kodowania samochodowego lub mycia detailingowego w Krakowie, to nasz główny obszar działania — obsługujemy tu klientów z dojazdem pod wskazany adres.",
@@ -64,10 +64,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-wadowice",
     city: "Wadowice",
     areaStatus: "regularnie",
-    metaTitle: "Detailing i kodowanie samochodowe Wadowice",
+    metaTitle: "Kodowanie BMW i CarPlay Wadowice",
     metaDescription:
-      "Kodowanie samochodowe i mycie detailingowe w Wadowicach — dojazd do klienta, blisko naszej bazy w Kalwarii Zebrzydowskiej.",
-    heroTitle: "Detailing i kodowanie samochodowe w Wadowicach",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Wadowicach. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Wadowicach",
     heroSubtitle: "Wadowice leżą blisko naszej bazy w Kalwarii Zebrzydowskiej — dojeżdżamy tu regularnie.",
     intro: [
       "Wadowice leżą blisko naszej bazy w Kalwarii Zebrzydowskiej, więc dojazd jest krótki.",
@@ -92,10 +92,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-kalwaria-zebrzydowska",
     city: "Kalwaria Zebrzydowska",
     areaStatus: "siedziba",
-    metaTitle: "Detailing i kodowanie samochodowe Kalwaria Zebrzydowska",
+    metaTitle: "Kodowanie BMW i CarPlay Kalwaria Zebrzydowska",
     metaDescription:
-      "Kodowanie samochodowe i mycie detailingowe w Kalwarii Zebrzydowskiej — tu mieści się nasza baza. Dojazd pod wskazany adres.",
-    heroTitle: "Detailing i kodowanie samochodowe w Kalwarii Zebrzydowskiej",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Kalwarii Zebrzydowskiej. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Kalwarii Zebrzydowskiej",
     heroSubtitle: "Kalwaria Zebrzydowska to nasza baza — tu masz nas najbliżej.",
     intro: [
       "Kalwaria Zebrzydowska to miejsce, z którego wyruszamy na każdy dojazd — jeśli mieszkasz w okolicy, dojazd do Ciebie jest najkrótszy.",
@@ -120,10 +120,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-wieliczka",
     city: "Wieliczka",
     areaStatus: "po uzgodnieniu",
-    metaTitle: "Detailing i kodowanie samochodowe Wieliczka",
+    metaTitle: "Kodowanie BMW i CarPlay Wieliczka",
     metaDescription:
-      "Kodowanie samochodowe i mycie detailingowe w Wieliczce — dojazd po wcześniejszym uzgodnieniu telefonicznym. Sprawdź ofertę ADMIC GARAGE.",
-    heroTitle: "Detailing i kodowanie samochodowe w Wieliczce",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Wieliczce. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Wieliczce",
     heroSubtitle: "Do Wieliczki dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
     intro: [
       "Wieliczka sąsiaduje z Krakowem — dojeżdżamy tu po wcześniejszym uzgodnieniu telefonicznym, często przy okazji wizyty w Krakowie i najbliższej okolicy.",
@@ -148,10 +148,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-myslenice",
     city: "Myślenice",
     areaStatus: "po uzgodnieniu",
-    metaTitle: "Detailing i kodowanie samochodowe Myślenice",
+    metaTitle: "Kodowanie BMW i CarPlay Myślenice",
     metaDescription:
-      "Kodowanie samochodowe i mycie detailingowe w Myślenicach — dojazd po wcześniejszym uzgodnieniu telefonicznym. Sprawdź ofertę ADMIC GARAGE.",
-    heroTitle: "Detailing i kodowanie samochodowe w Myślenicach",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Myślenicach. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Myślenicach",
     heroSubtitle: "Do Myślenic dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
     intro: [
       "Myślenice leżą niedaleko naszej bazy w Kalwarii Zebrzydowskiej — dojeżdżamy tu po wcześniejszym uzgodnieniu telefonicznym, często łącząc wizytę z inną realizacją w okolicy.",
@@ -176,10 +176,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-tarnow",
     city: "Tarnów",
     areaStatus: "po uzgodnieniu",
-    metaTitle: "Detailing i kodowanie samochodowe Tarnów",
+    metaTitle: "Kodowanie BMW i CarPlay Tarnów",
     metaDescription:
-      "Kodowanie samochodowe i mycie detailingowe w Tarnowie — dojazd po wcześniejszym uzgodnieniu telefonicznym. Sprawdź ofertę ADMIC GARAGE.",
-    heroTitle: "Detailing i kodowanie samochodowe w Tarnowie",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Tarnowie. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Tarnowie",
     heroSubtitle: "Do Tarnowa dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
     intro: [
       "Tarnów leży dalej od naszej bazy niż większość obsługiwanych miejscowości — dojeżdżamy tu po wcześniejszym uzgodnieniu telefonicznym, najlepiej z odpowiednim wyprzedzeniem.",
@@ -204,10 +204,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-andrychow",
     city: "Andrychów",
     areaStatus: "po uzgodnieniu",
-    metaTitle: "Detailing i kodowanie samochodowe Andrychów",
+    metaTitle: "Kodowanie BMW i CarPlay Andrychów",
     metaDescription:
-      "Kodowanie samochodowe (BMW, MINI, VAG, Mercedes), CarPlay, zdalne odpalanie BMW i mycie detailingowe w Andrychowie. Dojazd do klienta z powiatu wadowickiego.",
-    heroTitle: "Detailing i kodowanie samochodowe w Andrychowie",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Andrychowie. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Andrychowie",
     heroSubtitle: "Andrychów to ten sam powiat co nasza baza — dojeżdżamy pod wskazany adres.",
     intro: [
       "Andrychów leży w powiecie wadowickim, tak jak nasza baza w Kalwarii Zebrzydowskiej, więc to dla nas bliski kierunek. Dojazd ustalamy telefonicznie.",
@@ -232,10 +232,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-oswiecim",
     city: "Oświęcim",
     areaStatus: "po uzgodnieniu",
-    metaTitle: "Detailing i kodowanie samochodowe Oświęcim",
+    metaTitle: "Kodowanie BMW i CarPlay Oświęcim",
     metaDescription:
-      "Kodowanie samochodowe, aktywacja CarPlay, zdalne odpalanie BMW i mycie detailingowe w Oświęcimiu. Dojazd do klienta po uzgodnieniu terminu.",
-    heroTitle: "Detailing i kodowanie samochodowe w Oświęcimiu",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Oświęcimiu. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Oświęcimiu",
     heroSubtitle: "Do Oświęcimia i okolic dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
     intro: [
       "Oświęcim to zachodni kierunek od naszej bazy w Kalwarii Zebrzydowskiej. Dojeżdżamy tu po uzgodnieniu terminu, obsługując też okoliczne miejscowości powiatu oświęcimskiego.",
@@ -260,10 +260,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-olkusz",
     city: "Olkusz",
     areaStatus: "po uzgodnieniu",
-    metaTitle: "Detailing i kodowanie samochodowe Olkusz",
+    metaTitle: "Kodowanie BMW i CarPlay Olkusz",
     metaDescription:
-      "Kodowanie samochodowe, CarPlay, zdalne odpalanie BMW i mycie detailingowe w Olkuszu. Dojazd do klienta po uzgodnieniu terminu. ADMIC GARAGE.",
-    heroTitle: "Detailing i kodowanie samochodowe w Olkuszu",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Olkuszu. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Olkuszu",
     heroSubtitle: "Do Olkusza dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
     intro: [
       "Olkusz leży na północny zachód od Krakowa. Dojeżdżamy tu po uzgodnieniu terminu, najlepiej z wyprzedzeniem, bo wizyty planujemy razem z innymi realizacjami w okolicy.",
@@ -288,10 +288,10 @@ export const localSeoPages: LocalSeoPage[] = [
     slug: "detailing-i-kodowanie-nowy-targ",
     city: "Nowy Targ",
     areaStatus: "po uzgodnieniu",
-    metaTitle: "Detailing i kodowanie samochodowe Nowy Targ",
+    metaTitle: "Kodowanie BMW i CarPlay Nowy Targ",
     metaDescription:
-      "Kodowanie samochodowe, CarPlay, zdalne odpalanie BMW i mycie detailingowe w Nowym Targu i na Podhalu. Dojazd do klienta po uzgodnieniu terminu.",
-    heroTitle: "Detailing i kodowanie samochodowe w Nowym Targu",
+      "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW w Nowym Targu. Dojazd do klienta. Także mycie detailingowe.",
+    heroTitle: "Kodowanie samochodowe i CarPlay w Nowym Targu",
     heroSubtitle: "Do Nowego Targu i na Podhale dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
     intro: [
       "Nowy Targ to nasz kierunek na południe, przez Myślenice. Dojeżdżamy tu po uzgodnieniu terminu, łącząc wizyty z innymi realizacjami na Podhalu.",
