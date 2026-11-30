@@ -40,11 +40,16 @@ export function Footer() {
 
         <div>
           <p className="text-sm font-semibold uppercase tracking-wider text-paper-100">Obszar działania</p>
-          <ul className="mt-4 space-y-2">
+          <p className="mt-2 text-xs text-paper-500">Kodowanie i detailing z dojazdem</p>
+          <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2">
             {localSeoPages.map((p) => (
               <li key={p.slug}>
-                <Link href={`/${p.slug}`} className="text-sm text-paper-500 hover:text-paper-200">
-                  Kodowanie samochodów {p.city}
+                <Link
+                  href={`/${p.slug}`}
+                  title={`Kodowanie i detailing — ${p.city}`}
+                  className="text-sm text-paper-500 hover:text-paper-200"
+                >
+                  {p.city}
                 </Link>
               </li>
             ))}
