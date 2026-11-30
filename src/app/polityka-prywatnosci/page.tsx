@@ -141,7 +141,8 @@ export default function PolitykaPrywatnosci() {
             korespondencji oraz ustaleń dotyczących usługi, a następnie przez okres 12 miesięcy na
             potrzeby ewentualnego ponownego kontaktu lub do czasu upływu okresu przedawnienia
             potencjalnych roszczeń. Dotyczy to także dodatkowych pól formularza na stronie
-            /carplay-i-kodowanie-bmw (model, rocznik, iDrive, VIN, UTM).
+            /carplay-i-kodowanie-bmw (model, rocznik, iDrive, VIN, UTM) oraz na stronie
+            /zdalne-odpalanie-bmw (model, rocznik, silnik).
           </LegalP>
           <LegalP>
             Dane zbierane przez Google Analytics 4 i Google Ads (po zgodzie) są przechowywane przez

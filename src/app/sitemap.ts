@@ -18,6 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${site.url}/faq`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${site.url}/kontakt`, changeFrequency: "yearly", priority: 0.6 },
     { url: `${site.url}/carplay-i-kodowanie-bmw`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${site.url}/zdalne-odpalanie-bmw`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${site.url}/polityka-prywatnosci`, changeFrequency: "yearly", priority: 0.2 },
     { url: `${site.url}/polityka-cookies`, changeFrequency: "yearly", priority: 0.2 },
   ];

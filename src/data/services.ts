@@ -130,6 +130,7 @@ export const services: Service[] = [
         items: [
           "Aktywacja Apple CarPlay / Android Auto",
           "Ukryte funkcje fabryczne (m.in. digital speedometer, video in motion)",
+          "Zdalne odpalanie silnika — Remote Engine Start 1CR (zależnie od auta)",
           "Kodowanie jednostek multimedialnych",
           "Retrofity i konwersje modułów",
         ],
@@ -195,11 +196,18 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["multimedia-retrofit", "mycie-detailingowe"],
-    landing: {
-      href: "/carplay-i-kodowanie-bmw",
-      title: "Masz BMW? Aktywacja CarPlay i zdalne kodowanie BMW",
-      description: "Sprawdź, jak wygląda sprawdzenie kompatybilności Twojego BMW i zdalne kodowanie — krok po kroku, z formularzem.",
-    },
+    landings: [
+      {
+        href: "/carplay-i-kodowanie-bmw",
+        title: "Masz BMW? Aktywacja CarPlay i zdalne kodowanie BMW",
+        description: "Sprawdź, jak wygląda sprawdzenie kompatybilności Twojego BMW i zdalne kodowanie — krok po kroku, z formularzem.",
+      },
+      {
+        href: "/zdalne-odpalanie-bmw",
+        title: "Zdalne odpalanie BMW — aktywacja Remote Engine Start 1CR",
+        description: "Uruchamianie silnika z fabrycznego kluczyka. Sprawdź, od czego zależy kompatybilność Twojego BMW.",
+      },
+    ],
   },
 
   // =========================== MULTIMEDIA & RETROFIT =========================
@@ -301,11 +309,13 @@ export const services: Service[] = [
       },
     ],
     relatedSlugs: ["kodowanie-samochodowe", "mycie-detailingowe"],
-    landing: {
-      href: "/carplay-i-kodowanie-bmw",
-      title: "Masz BMW? Aktywacja CarPlay i zdalne kodowanie BMW",
-      description: "Sprawdź, jak wygląda sprawdzenie kompatybilności Twojego BMW i zdalne kodowanie — krok po kroku, z formularzem.",
-    },
+    landings: [
+      {
+        href: "/carplay-i-kodowanie-bmw",
+        title: "Masz BMW? Aktywacja CarPlay i zdalne kodowanie BMW",
+        description: "Sprawdź, jak wygląda sprawdzenie kompatybilności Twojego BMW i zdalne kodowanie — krok po kroku, z formularzem.",
+      },
+    ],
   },
 ];
 

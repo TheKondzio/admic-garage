@@ -25,6 +25,7 @@ const ALLOWED_FIELDS: Record<string, number> = {
   idrive: 60,
   idrive_version: 60,
   vin: 30,
+  engine: 80,
   message: 3000,
   source: 80,
   page: 200,
