@@ -11,7 +11,7 @@ import { confirmedServices } from "@/data/services";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "FAQ — najczęstsze pytania",
+  title: "FAQ – kodowanie samochodowe, CarPlay i dojazd",
   description:
     "Najczęstsze pytania o usługi ADMIC GARAGE: kodowanie samochodowe, multimedia, retrofit, mycie detailingowe, obszar działania i wycenę.",
   path: "/faq",

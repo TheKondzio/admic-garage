@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/layout/PageShell";
 import { Container } from "@/components/ui/Container";
@@ -27,6 +28,24 @@ function projectMetaDescription(title: string, description?: string): string {
   return `${lead}Realizacja: ${title}. ADMIC GARAGE — kodowanie i multimedia z dojazdem, Kraków i okolice.`.slice(0, 160);
 }
 
+// Realizacja BMW linkuje do podstrony usługi, której dotyczy — przekazuje jej
+// „moc” i prowadzi czytelnika do formularza. Dopasowanie po tytule/pojeździe.
+function matchingLanding(text: string) {
+  if (/remote\s*start|zdaln\w* (odpal|uruchom)|\b1cr\b/i.test(text))
+    return {
+      href: "/zdalne-odpalanie-bmw",
+      title: "Zdalne odpalanie BMW (Remote Engine Start 1CR)",
+      text: "Sprawdź, czy w Twoim BMW da się aktywować uruchamianie silnika z fabrycznego kluczyka.",
+    };
+  if (/\bbmw\b/i.test(text) && /carplay/i.test(text))
+    return {
+      href: "/carplay-i-kodowanie-bmw",
+      title: "Aktywacja Apple CarPlay w BMW",
+      text: "Sprawdź, jaki masz iDrive i czy CarPlay da się aktywować w Twoim BMW.",
+    };
+  return undefined;
+}
+
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const project = await getPublishedProjectBySlug(params.slug);
   if (!project) return {};
@@ -44,6 +63,7 @@ export default async function ProjectPage({ params }: { params: { slug: string }
   if (!project) notFound();
 
   const relatedService = project.service ? getServiceBySlug(project.service) : undefined;
+  const landing = matchingLanding(`${project.title} ${project.vehicle ?? ""}`);
 
   return (
     <PageShell>
@@ -111,6 +131,23 @@ export default async function ProjectPage({ params }: { params: { slug: string }
               afterImage={project.afterImage}
               afterAlt={getAfterAlt(project)}
             />
+          </Container>
+        </section>
+      )}
+
+      {landing && (
+        <section className="bg-ink-950 pb-14">
+          <Container className="max-w-3xl">
+            <Link
+              href={landing.href}
+              className="block rounded border border-ink-800 bg-ink-900 p-6 transition-colors hover:border-accent/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            >
+              <p className="font-display text-lg font-semibold text-paper-100">{landing.title}</p>
+              <p className="mt-2 text-sm leading-relaxed text-paper-400">{landing.text}</p>
+              <span className="mt-3 inline-block text-sm font-semibold text-accent-light">
+                Sprawdź swoje BMW <span aria-hidden="true">→</span>
+              </span>
+            </Link>
           </Container>
         </section>
       )}

@@ -13,7 +13,7 @@ const sora = Sora({ subsets: ["latin", "latin-ext"], variable: "--font-sora", we
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Kodowanie samochodowe i detailing Kraków | ADMIC GARAGE",
+    default: "Kodowanie BMW i CarPlay Kraków – z dojazdem | ADMIC GARAGE",
     template: "%s | ADMIC GARAGE",
   },
   description:
@@ -38,14 +38,14 @@ export const metadata: Metadata = {
     locale: "pl_PL",
     url: site.url,
     siteName: site.name,
-    title: "Kodowanie samochodowe i detailing Kraków | ADMIC GARAGE",
+    title: "Kodowanie BMW i CarPlay Kraków – z dojazdem | ADMIC GARAGE",
     description:
       "Kodowanie samochodowe (BMW, MINI, VAG, Mercedes-Benz), CarPlay, retrofit i mycie detailingowe z dojazdem do klienta. Kraków i okolice, także Wadowice i Kalwaria Zebrzydowska.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "ADMIC GARAGE — kodowanie samochodowe, multimedia, detailing" }], // plik: public/og-image.jpg
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kodowanie samochodowe i detailing Kraków | ADMIC GARAGE",
+    title: "Kodowanie BMW i CarPlay Kraków – z dojazdem | ADMIC GARAGE",
     description: "Kodowanie samochodowe, CarPlay, retrofit i mycie detailingowe z dojazdem do klienta.",
     images: ["/og-image.jpg"],
   },
