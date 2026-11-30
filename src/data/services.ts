@@ -36,49 +36,35 @@ export const services: Service[] = [
       "Mycie detailingowe w Krakowie i okolicach: mycie zewnętrzne, czyszczenie wnętrza, pranie tapicerki, pielęgnacja skóry, czyszczenie felg. Dojazd do klienta.",
 
     intro: [
-      "Mycie detailingowe w ADMIC GARAGE to kompleksowa usługa — mycie i pielęgnacja karoserii, dokładne czyszczenie wnętrza oraz głębokie pranie tapicerki w jednej wizycie.",
-      "Pranie tapicerki nie jest osobną usługą, tylko naturalną częścią mycia detailingowego — dotyczy to zarówno tapicerki materiałowej, jak i foteli czy podsufitki. Możesz też zamówić samo pranie tapicerki, bez pełnego zakresu — zakres zawsze ustalamy indywidualnie.",
-    ],
-    forWho: [
-      "Chcesz, żeby auto wyglądało i pachniało jak nowe — na zewnątrz i wewnątrz.",
-      "Tapicerka ma widoczne plamy lub zabrudzenia, których nie usunie odkurzanie.",
-      "Wnętrze pachnie nieprzyjemnie mimo regularnego sprzątania.",
-      "Kupiłeś auto z drugiej ręki i chcesz odświeżyć je przed pierwszą jazdą.",
-      "Zależy Ci na regularnej pielęgnacji auta z dojazdem, bez wizyty w myjni.",
+      "Mycie karoserii, czyszczenie wnętrza i pranie tapicerki w jednej wizycie, z dojazdem do Ciebie. Możesz też zamówić samo pranie tapicerki.",
     ],
     whatWeDo: [
       "Mycie ręczne zewnętrzne i mycie silnika",
       "Odkurzanie i czyszczenie wnętrza",
       "Pranie tapicerki, foteli i podsufitki",
       "Pielęgnacja skóry i ozonowanie wnętrza",
-      "Czyszczenie felg, opon, usuwanie nieprzyjemnych zapachów",
-    ],
-    benefits: [
-      "Czyste, zadbane wnętrze bez konieczności wizyty w myjni",
-      "Usunięcie zabrudzeń i zapachów u źródła, nie ich maskowanie",
-      "Zadbana skóra, felgi i tapicerka w jednej wizycie",
-      "Możliwość zamówienia samego prania tapicerki, jeśli to jedyne, czego potrzebujesz",
+      "Czyszczenie felg i opon",
+      "Usuwanie nieprzyjemnych zapachów",
     ],
     process: [
-      { step: 1, title: "Kontakt i zakres", description: "Ustalamy zakres — pełne mycie detailingowe czy np. samo pranie tapicerki." },
-      { step: 2, title: "Wycena", description: "Przedstawiamy indywidualną wycenę na podstawie stanu i wielkości auta." },
-      { step: 3, title: "Termin i miejsce", description: "Umawiamy dogodny termin, z dojazdem do Ciebie." },
-      { step: 4, title: "Realizacja", description: "Wykonujemy uzgodniony zakres — mycie, wnętrze, tapicerkę." },
+      { step: 1, title: "Zakres", description: "Pełne mycie czy np. samo pranie tapicerki." },
+      { step: 2, title: "Wycena", description: "Zależnie od stanu i wielkości auta." },
+      { step: 3, title: "Termin", description: "Dojeżdżamy do Ciebie." },
+      { step: 4, title: "Realizacja", description: "Wykonujemy uzgodniony zakres." },
     ],
-    priceNote: "Indywidualna wycena po ustaleniu zakresu i stanu samochodu.",
+    priceNote: "Wycena indywidualna, zależnie od zakresu i stanu auta.",
     faq: [
       {
-        question: "Czy pranie tapicerki to osobna usługa, czy część mycia detailingowego?",
-        answer:
-          "Pranie tapicerki jest standardowym elementem mycia detailingowego — wykonujemy je razem z resztą zakresu. Możesz też zamówić wyłącznie pranie tapicerki, bez mycia zewnętrznego, jeśli to jedyne, czego potrzebujesz.",
+        question: "Czy można zamówić samo pranie tapicerki?",
+        answer: "Tak. Pranie tapicerki jest częścią mycia detailingowego, ale możesz zamówić je osobno.",
       },
       {
-        question: "Czy dojeżdżacie na mycie detailingowe, czy trzeba przyjechać do Was?",
-        answer: "Dojeżdżamy do Ciebie — Kraków i okolice to nasz priorytet, obsługujemy też Wadowice i okolice Kalwarii Zebrzydowskiej.",
+        question: "Czy dojeżdżacie do klienta?",
+        answer: "Tak. Kraków i okolice, Wadowice i okolice Kalwarii Zebrzydowskiej.",
       },
       {
-        question: "Ile czasu zajmuje pranie tapicerki?",
-        answer: "Zależy od wielkości auta i stanu tapicerki — dokładny czas ustalamy przy wycenie, żeby podać realny termin, a nie orientacyjny.",
+        question: "Ile to trwa?",
+        answer: "Zależy od auta i zakresu. Czas podajemy przy wycenie.",
       },
     ],
     relatedSlugs: ["kodowanie-samochodowe", "multimedia-retrofit"],
@@ -104,29 +90,14 @@ export const services: Service[] = [
       "Kodowanie samochodowe w Krakowie i okolicach: BMW, MINI, VAG i Mercedes-Benz. Ukryte funkcje, CarPlay, diagnostyka. Sprawdź możliwości swojego auta.",
 
     intro: [
-      "Kodowanie to włączenie funkcji, które producent wbudował w samochód, ale nie aktywował fabrycznie w danej wersji wyposażenia — dzieje się to poprzez zmianę ustawień w komputerach pokładowych, a nie ingerencję mechaniczną.",
-      "Pracujemy z czterema markami: BMW, MINI, VAG (Volkswagen, Audi, Škoda, SEAT) oraz Mercedes-Benz. Zakres dostępnych funkcji różni się między markami, modelami i zastosowaną elektroniką — dlatego poniżej rozdzieliliśmy to na grupy.",
-    ],
-    forWho: [
-      "Masz BMW, MINI, auto z grupy VAG lub Mercedesa-Benz i chcesz sprawdzić, co jeszcze potrafi zrobić.",
-      "Brakuje Ci funkcji, o której wiesz, że istnieje w Twoim modelu, ale nie jest włączona.",
-      "Chcesz doposażyć auto bez wymiany podzespołów na nowe.",
-      "Nie wiesz, czy dana funkcja w ogóle jest dostępna w Twoim egzemplarzu.",
-    ],
-    whatWeDo: [
-      "Odblokowanie ukrytych funkcji fabrycznych",
-      "Zmiana wybranych ustawień fabrycznych",
-      "Kodowanie jednostek i modułów elektroniki",
-      "Diagnostyka — odczyt i kasowanie błędów",
-      "Aktywacja CarPlay / Android Auto tam, gdzie umożliwia to dana jednostka",
+      "Kodowanie włącza funkcje, które producent wbudował w auto, ale nie aktywował. To zmiana ustawień w sterownikach, bez ingerencji mechanicznej.",
     ],
     subSectionsHeading: "Marki i systemy",
     subSections: [
       {
         id: "bmw-mini",
         title: "BMW & MINI",
-        description:
-          "Najszerszy zakres kodowania spośród obsługiwanych marek. Pracujemy z jednostkami NBT, NBT EVO, MGU i starszym CIC.",
+        description: "Najszerszy zakres. Jednostki NBT, NBT EVO, MGU i CIC.",
         items: [
           "Aktywacja Apple CarPlay / Android Auto",
           "Ukryte funkcje fabryczne (m.in. digital speedometer, video in motion)",
@@ -138,8 +109,7 @@ export const services: Service[] = [
       {
         id: "vag",
         title: "VAG",
-        description:
-          "Volkswagen, Audi, Škoda i SEAT — kodowanie modułów i aktywacja funkcji dostępnych w danym egzemplarzu.",
+        description: "Volkswagen, Audi, Škoda i SEAT.",
         items: [
           "Aktywacja ukrytych funkcji fabrycznych",
           "Kodowanie modułów elektroniki",
@@ -149,7 +119,7 @@ export const services: Service[] = [
       {
         id: "mercedes-benz",
         title: "Mercedes-Benz",
-        description: "Kodowanie i aktywacja funkcji fabrycznych dostępnych w systemach elektroniki Mercedes-Benz.",
+        description: "Funkcje fabryczne dostępne w elektronice Mercedes-Benz.",
         items: [
           "Aktywacja ukrytych funkcji fabrycznych",
           "Kodowanie modułów elektroniki",
@@ -158,41 +128,27 @@ export const services: Service[] = [
       },
     ],
     compatibilityNote:
-      "Możliwości zależą od marki, konkretnego modelu, rocznika, wyposażenia oraz zastosowanej elektroniki. Przed wykonaniem usługi zawsze sprawdzamy kompatybilność telefonicznie lub na miejscu — niezależnie od marki.",
-    benefits: [
-      "Dostęp do funkcji fabrycznych, za które nie płacisz dodatkowo producentowi",
-      "Możliwość personalizacji wybranych ustawień auta",
-      "Diagnostyka, która pokazuje realny stan elektroniki",
-      "Wszystkie cztery marki w jednym miejscu — nie musisz szukać osobnego warsztatu dla każdej z nich",
-    ],
+      "Możliwości zależą od modelu, rocznika, wyposażenia i elektroniki. Każde auto sprawdzamy przed realizacją.",
     process: [
-      { step: 1, title: "Podajesz markę i model", description: "Marka, model, rocznik i — jeśli wiesz — zastosowana jednostka elektroniki." },
-      { step: 2, title: "Sprawdzamy możliwości", description: "Mówimy wprost, co da się aktywować w Twoim egzemplarzu." },
-      { step: 3, title: "Ustalamy zakres", description: "Wspólnie wybieramy, które funkcje aktywujemy." },
-      { step: 4, title: "Ustalamy termin", description: "Umawiamy dogodny termin i miejsce — z dojazdem do Ciebie." },
-      { step: 5, title: "Wykonujemy kodowanie", description: "Kodujemy auto i sprawdzamy działanie aktywowanych funkcji razem z Tobą." },
+      { step: 1, title: "Dane auta", description: "Marka, model, rocznik." },
+      { step: 2, title: "Sprawdzenie", description: "Mówimy wprost, co da się aktywować." },
+      { step: 3, title: "Zakres i termin", description: "Wybierasz funkcje, umawiamy dojazd." },
+      { step: 4, title: "Kodowanie", description: "Kodujemy i sprawdzamy działanie razem z Tobą." },
     ],
-    priceNote: "Indywidualna wycena po sprawdzeniu marki, modelu, rocznika i zastosowanej elektroniki.",
+    priceNote: "Wycena indywidualna, po sprawdzeniu auta.",
     faq: [
       {
         question: "Czy kodujecie tylko BMW i MINI?",
-        answer:
-          "Nie — kodujemy też auta z grupy VAG (Volkswagen, Audi, Škoda, SEAT) oraz Mercedes-Benz. Zakres dostępnych funkcji różni się między markami — w BMW i MINI jest zwykle najszerszy, ale każdą markę i model sprawdzamy indywidualnie.",
+        answer: "Nie. Kodujemy też VAG (Volkswagen, Audi, Škoda, SEAT) i Mercedes-Benz.",
       },
       {
-        question: "Czy kodowanie jest bezpieczne i legalne?",
+        question: "Czy kodowanie jest bezpieczne?",
         answer:
-          "Aktywujemy funkcje, które producent wbudował w oprogramowanie auta, i robimy to profesjonalnym sprzętem. Zakres zależy od modelu, rocznika i wyposażenia — przed realizacją sprawdzamy, co jest możliwe w Twoim aucie, i nie obiecujemy zmian, których nie da się potwierdzić. Jeśli auto jest na gwarancji, omów to z nami przed zleceniem: nie gwarantujemy, że zmiany nie wpłyną na jej warunki.",
+          "Aktywujemy funkcje przewidziane przez producenta, profesjonalnym sprzętem. Jeśli auto jest na gwarancji, omów to z nami przed zleceniem.",
       },
       {
-        question: "Czy muszę przyjechać do warsztatu?",
-        answer:
-          "Nie — dojeżdżamy do Ciebie w Krakowie i okolicy, a także do Wadowic. Nasza baza to Kalwaria Zebrzydowska. Dalsze lokalizacje ustalamy indywidualnie telefonicznie.",
-      },
-      {
-        question: "Skąd wiadomo, jakie funkcje da się aktywować w moim aucie?",
-        answer:
-          "Zależy to od marki, modelu, rocznika i zastosowanej elektroniki — dlatego zawsze sprawdzamy to indywidualnie, telefonicznie lub na miejscu, zanim podamy zakres i wycenę.",
+        question: "Skąd wiadomo, co da się aktywować w moim aucie?",
+        answer: "Sprawdzamy to indywidualnie, telefonicznie lub na miejscu, przed wyceną.",
       },
     ],
     relatedSlugs: ["multimedia-retrofit", "mycie-detailingowe"],
@@ -230,41 +186,24 @@ export const services: Service[] = [
       "Montaż CarPlay/Android Auto, wymiana ekranu multimedialnego, wirtualny kokpit i retrofit. Kraków i okolice, dojazd do klienta.",
 
     intro: [
-      "Apple CarPlay i Android Auto to sposób na wyświetlenie ekranu telefonu na multimedialnym ekranie samochodu — nawigacja, muzyka, połączenia i wiadomości bez trzymania telefonu w ręku.",
-      "Retrofit to z kolei modernizacja samochodu poprzez doposażenie go w rozwiązania, których wcześniej nie posiadał — większy ekran, cyfrowe liczniki czy wirtualny kokpit zamiast analogowych zegarów. Do tej kategorii należy też konwersja aut sprowadzonych z USA na polską specyfikację.",
-      "Jeśli Twoje auto obsługuje aktywację CarPlay przez kodowanie (np. BMW, MINI, VAG, Mercedes-Benz), zobacz też stronę kodowania samochodowego — tutaj skupiamy się na rozwiązaniach sprzętowych i modernizacji, dostępnych niezależnie od marki.",
-    ],
-    forWho: [
-      "Masz starsze auto bez fabrycznego CarPlay.",
-      "Chcesz korzystać z nawigacji z telefonu zamiast fabrycznej mapy.",
-      "Zależy Ci na większym, nowocześniejszym ekranie multimedialnym.",
-      "Chcesz cyfrowy licznik / wirtualny kokpit zamiast analogowych zegarów.",
-      "Sprowadziłeś auto z USA i potrzebujesz dopasowania do polskiej specyfikacji.",
-    ],
-    whatWeDo: [
-      "Montaż boxu CarPlay / Android Auto — niezależnie od marki auta",
-      "Wymiana ekranu multimedialnego na większy, z systemem Linux",
-      "Montaż wirtualnego kokpitu / wymiana liczników na cyfrowe",
-      "Retrofity modułów i doposażenie zgodnie z modelem auta",
-      "Konwersja samochodu z USA na polską specyfikację",
+      "CarPlay i Android Auto, większe ekrany, cyfrowe liczniki i konwersja aut z USA. Rozwiązania sprzętowe, niezależnie od marki auta.",
     ],
     subSectionsHeading: "Co obejmuje ta usługa",
     subSections: [
       {
         id: "carplay",
         title: "CarPlay & Android Auto",
-        description:
-          "Zewnętrzny box CarPlay/Android Auto podłączany do oryginalnego ekranu — rozwiązanie dla aut bez natywnej aktywacji przez kodowanie, praktycznie niezależnie od marki i rocznika.",
+        description: "Box podłączany do oryginalnego ekranu. Dla aut bez aktywacji przez kodowanie.",
         items: [
           "Montaż boxu CarPlay / Android Auto",
-          "Podłączenie do oryginalnego ekranu, bez zmian w wyglądzie deski rozdzielczej",
+          "Bez zmian w wyglądzie deski rozdzielczej",
           "Aktualizacje map i oprogramowania",
         ],
       },
       {
         id: "retrofit",
         title: "Retrofit",
-        description: "Doposażenie auta w rozwiązania, których wcześniej nie miało — dobierane indywidualnie do modelu.",
+        description: "Doposażenie dobierane do modelu auta.",
         items: [
           "Wymiana ekranu multimedialnego na większy",
           "Wirtualny kokpit / cyfrowe liczniki",
@@ -272,40 +211,27 @@ export const services: Service[] = [
         ],
       },
     ],
-    compatibilityNote:
-      "To, które rozwiązanie pasuje do Twojego auta, zależy od modelu, rocznika i obecnego wyposażenia. Sprawdzamy to zawsze przed wyceną — nie obiecujemy z góry jednego rozwiązania.",
-    benefits: [
-      "Wygodniejsza nawigacja z telefonu zamiast fabrycznej mapy",
-      "Nowocześniejszy ekran i multimedia bez wymiany całego samochodu",
-      "Czytelniejsze, cyfrowe wskazania zamiast analogowych liczników",
-      "Auto z USA dopasowane do polskich warunków i przepisów",
-    ],
+    compatibilityNote: "Rozwiązanie dobieramy do modelu, rocznika i wyposażenia. Sprawdzamy to przed wyceną.",
     process: [
-      { step: 1, title: "Podajesz model i rocznik", description: "Na tej podstawie wstępnie oceniamy dostępne rozwiązania." },
-      { step: 2, title: "Analiza samochodu", description: "Sprawdzamy obecne wyposażenie i jednostkę multimedialną." },
-      { step: 3, title: "Dobór rozwiązania i wycena", description: "Proponujemy rozwiązanie dopasowane do Twojego auta i przedstawiamy wycenę." },
-      { step: 4, title: "Montaż i konfiguracja", description: "Wykonujemy montaż i konfigurujemy nowe elementy." },
-      { step: 5, title: "Test", description: "Sprawdzamy działanie razem z Tobą przed odbiorem." },
+      { step: 1, title: "Model i rocznik", description: "Wstępnie oceniamy możliwości." },
+      { step: 2, title: "Dobór i wycena", description: "Proponujemy rozwiązanie dla Twojego auta." },
+      { step: 3, title: "Montaż", description: "Montujemy i konfigurujemy." },
+      { step: 4, title: "Test", description: "Sprawdzamy działanie razem z Tobą." },
     ],
-    priceNote: "Indywidualna wycena — zależy od wybranego rozwiązania i zakresu retrofitu.",
+    priceNote: "Wycena indywidualna, zależnie od rozwiązania.",
     faq: [
       {
-        question: "Czy CarPlay będzie działał w moim samochodzie?",
+        question: "Czy CarPlay będzie działał w moim aucie?",
         answer:
-          "Prawdopodobnie tak — box CarPlay/Android Auto montujemy praktycznie niezależnie od marki i rocznika. Jeśli Twoje auto obsługuje aktywację przez kodowanie, to tańsza opcja — sprawdzamy obie możliwości przed wyceną.",
+          "Najczęściej tak, bo box montujemy niezależnie od marki. Jeśli auto obsługuje aktywację przez kodowanie, to tańsza opcja. Sprawdzamy obie.",
       },
       {
-        question: "Czym różni się to od kodowania?",
-        answer:
-          "Kodowanie aktywuje CarPlay jako funkcję fabryczną w obsługiwanych markach (zobacz stronę kodowania samochodowego). Tutaj chodzi o rozwiązania sprzętowe — box CarPlay, nowy ekran, wirtualny kokpit — dostępne niezależnie od tego, czy dana marka obsługuje kodowanie tej funkcji.",
-      },
-      {
-        question: "Czy mój samochód nadaje się do retrofitu?",
-        answer: "Zależy od modelu, rocznika i obecnego wyposażenia — to sprawdzamy indywidualnie przed wyceną.",
+        question: "Czym to się różni od kodowania?",
+        answer: "Kodowanie włącza CarPlay fabrycznie. Tutaj montujemy sprzęt: box, ekran lub wirtualny kokpit.",
       },
       {
         question: "Na czym polega konwersja auta z USA?",
-        answer: "To dopasowanie samochodu sprowadzonego z USA do polskiej specyfikacji — zakres ustalamy indywidualnie po sprawdzeniu konkretnego egzemplarza.",
+        answer: "Na dopasowaniu auta do polskiej specyfikacji. Zakres ustalamy po sprawdzeniu egzemplarza.",
       },
     ],
     relatedSlugs: ["kodowanie-samochodowe", "mycie-detailingowe"],
