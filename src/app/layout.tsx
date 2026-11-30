@@ -3,6 +3,7 @@ import { Inter, Sora } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
 import { confirmedServices } from "@/data/services";
+import { localSeoPages } from "@/data/localSeo";
 import { GoogleTag } from "@/components/cookies/GoogleTag";
 import { CookieConsentBanner } from "@/components/cookies/CookieConsentBanner";
 
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s | ADMIC GARAGE",
   },
   description:
-    "Kodowanie samochodowe (BMW, MINI, VAG, Mercedes-Benz), CarPlay i Android Auto, retrofit oraz mycie detailingowe z dojazdem do klienta w Krakowie i okolicy. Obsługujemy też Wadowice i Kalwarię Zebrzydowską — naszą bazę.",
+    "Kodowanie BMW, MINI, VAG i Mercedes, aktywacja CarPlay i zdalne odpalanie BMW z dojazdem do klienta. Kraków, Wadowice, Kalwaria Zebrzydowska i okolice.",
   keywords: [
     "kodowanie samochodowe Kraków",
     "kodowanie BMW Kraków",
@@ -63,9 +64,10 @@ const localBusinessJsonLd = {
   url: site.url,
   telephone: site.phone,
   email: site.email,
-  areaServed: site.serviceArea.areas.map((area) => ({
-    "@type": "Place",
-    name: area,
+  // Wszystkie miasta z lokalnymi podstronami (localSeo.ts) — jedno źródło prawdy.
+  areaServed: localSeoPages.map((p) => ({
+    "@type": "City",
+    name: p.city,
   })),
   address: {
     "@type": "PostalAddress",

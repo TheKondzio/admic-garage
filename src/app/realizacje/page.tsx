@@ -9,7 +9,7 @@ import { getPublishedProjects } from "@/lib/supabase/publicProjects";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Realizacje",
+  title: "Realizacje – kodowanie BMW, CarPlay i retrofit",
   description:
     "Realizacje ADMIC GARAGE: kodowanie samochodowe, multimedia i retrofit, mycie detailingowe. Portfolio z podziałem na kategorie.",
   path: "/realizacje",

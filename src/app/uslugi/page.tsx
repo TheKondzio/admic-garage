@@ -9,7 +9,7 @@ import { site } from "@/data/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Usługi",
+  title: "Usługi – kodowanie samochodowe, CarPlay, retrofit",
   description:
     "Pełna oferta ADMIC GARAGE: kodowanie samochodowe (BMW, MINI, VAG, Mercedes-Benz), multimedia i retrofit, mycie detailingowe. Kraków i okolice, dojazd do klienta.",
   path: "/uslugi",

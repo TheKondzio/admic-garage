@@ -5,7 +5,7 @@ import { Contact } from "@/components/sections/Contact";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Kontakt",
+  title: "Kontakt – kodowanie samochodowe Kraków",
   description:
     "Skontaktuj się z ADMIC GARAGE — telefon, WhatsApp, e-mail lub formularz. Kraków i okolice, dojazd do klienta.",
   path: "/kontakt",
