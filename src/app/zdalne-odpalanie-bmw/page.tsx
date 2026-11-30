@@ -10,7 +10,14 @@ import { LandingTracking } from "@/components/landing/LandingTracking";
 import { RemoteStartLeadForm } from "@/components/landing/RemoteStartLeadForm";
 import { remoteStartBmw as c, remoteStartWhatsappHref } from "@/data/remoteStartBmw";
 import { site } from "@/data/site";
+import { localSeoPages } from "@/data/localSeo";
 import { defaultOgImage, pageMetadata } from "@/lib/seo";
+import { getPublishedProjectBySlug } from "@/lib/supabase/publicProjects";
+
+// Realizacja z panelu pokazana jako dowód. Strona odświeża się co godzinę,
+// więc zmiana/usunięcie realizacji w panelu nie zostawi martwego linku na długo.
+export const revalidate = 3600;
+const REALIZACJA_SLUG = "bmw-g20-aktywacja-remote-start";
 
 const pageUrl = `${site.url}${c.path}`;
 
@@ -33,7 +40,7 @@ const serviceJsonLd = {
   description: c.meta.description,
   url: pageUrl,
   provider: { "@type": "AutoRepair", "@id": `${site.url}/#business`, name: site.name, url: site.url, telephone: site.phone },
-  areaServed: site.serviceArea.areas.map((name) => ({ "@type": "Place", name })),
+  areaServed: localSeoPages.map((p) => ({ "@type": "City", name: p.city })),
 };
 
 // VideoObject: pozwala Google pokazać film w wynikach wyszukiwania i w zakładce Wideo.
@@ -75,8 +82,9 @@ const secondaryCta =
   "inline-flex min-h-[48px] items-center justify-center gap-2 rounded border border-ink-600 px-6 py-3 text-sm font-semibold tracking-wide text-paper-100 transition-colors hover:border-paper-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper-300";
 const inlineLink = "font-semibold text-accent-light underline-offset-2 hover:text-accent hover:underline";
 
-export default function RemoteStartBmwPage() {
+export default async function RemoteStartBmwPage() {
   const { hero, video, about, how, compat, process, why, contact } = c;
+  const realizacja = await getPublishedProjectBySlug(REALIZACJA_SLUG);
 
   return (
     <PageShell>
@@ -191,6 +199,20 @@ export default function RemoteStartBmwPage() {
           </ol>
 
           <p className={`mt-8 max-w-3xl ${bodyClass}`}>{how.note}</p>
+
+          {realizacja && (
+            <Link
+              href={`/realizacje/${realizacja.slug}`}
+              className={`mt-8 block max-w-3xl ${cardOnAlt} p-6 transition-colors hover:border-accent/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent`}
+            >
+              <p className="text-xs font-semibold uppercase tracking-wider text-accent-light">Nasza realizacja</p>
+              <p className={`mt-2 ${h3Class}`}>{realizacja.title}</p>
+              {realizacja.description && <p className={`mt-2 ${bodyClass}`}>{realizacja.description}</p>}
+              <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-accent-light">
+                Zobacz realizację <span aria-hidden="true">→</span>
+              </span>
+            </Link>
+          )}
         </Container>
       </section>
 

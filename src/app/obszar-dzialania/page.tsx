@@ -7,7 +7,7 @@ import { Container } from "@/components/ui/Container";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Obszar działania",
+  title: "Obszar działania – Kraków, Wadowice i okolice",
   description:
     "ADMIC GARAGE — kodowanie samochodowe, multimedia i retrofit, mycie detailingowe z dojazdem do klienta. Kraków i okolice, Wadowice, baza w Kalwarii Zebrzydowskiej.",
   path: "/obszar-dzialania",

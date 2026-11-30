@@ -39,13 +39,15 @@ export function Hero() {
             {site.serviceArea.primary} · dojazd do klienta
           </p>
 
-          <h1 className="font-display text-5xl font-extrabold leading-[1.05] text-paper-100 sm:text-6xl">
-            Twój samochód. <span className="text-accent">Więcej możliwości.</span>
+          {/* H1 z głównymi frazami (kodowanie BMW, CarPlay, Kraków) — Google czyta go
+              jako temat strony głównej. */}
+          <h1 className="font-display text-4xl font-extrabold leading-[1.05] text-paper-100 sm:text-5xl">
+            Kodowanie BMW i CarPlay <span className="text-accent">z dojazdem w Krakowie</span>
           </h1>
 
           <p className="mt-7 text-lg leading-relaxed text-paper-300">
             Kodowanie samochodowe, multimedia i retrofit oraz mycie detailingowe — z dojazdem do
-            klienta w Krakowie, Wadowicach i okolicy. Bazujemy w {site.base.city}.
+            klienta w Krakowie, Wadowicach i okolicy. Nasza baza: {site.base.city}.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-4">

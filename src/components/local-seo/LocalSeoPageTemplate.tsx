@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -21,11 +22,17 @@ const areaStatusLabel: Record<LocalSeoPage["areaStatus"], string> = {
 
 export function LocalSeoPageTemplate({ page }: { page: LocalSeoPage }) {
   // Realne kafle usług — te same dane co na /uslugi, nie duplikujemy treści.
-  const relevantServices = services.filter(
-    (s) => s.confirmed && (s.slug === "kodowanie-samochodowe" || s.slug === "mycie-detailingowe")
-  );
+  const relevantServices = services.filter((s) => s.confirmed);
 
-  const otherCities = localSeoPages.filter((p) => p.slug !== page.slug).slice(0, 3);
+  // Wszystkie pozostałe miasta: każda lokalna podstrona linkuje do każdej innej
+  // (wcześniej tylko 3 pierwsze, przez co dalsze miasta dostawały mało linków).
+  const otherCities = localSeoPages.filter((p) => p.slug !== page.slug);
+
+  // Najczęściej wyszukiwane usługi BMW — osobne podstrony z pełną treścią.
+  const bmwLinks = [
+    { href: "/zdalne-odpalanie-bmw", title: "Zdalne odpalanie BMW (1CR)", text: "Uruchamianie silnika z fabrycznego kluczyka." },
+    { href: "/carplay-i-kodowanie-bmw", title: "Apple CarPlay w BMW", text: "Aktywacja CarPlay i kodowanie funkcji BMW." },
+  ];
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -42,7 +49,7 @@ export function LocalSeoPageTemplate({ page }: { page: LocalSeoPage }) {
     "@type": "Service",
     name: `Kodowanie samochodowe i detailing — ${page.city}`,
     description: page.metaDescription,
-    provider: { "@type": "AutoRepair", name: site.name, url: site.url },
+    provider: { "@type": "AutoRepair", "@id": `${site.url}/#business`, name: site.name, url: site.url },
     areaServed: { "@type": "City", name: page.city },
   };
 
@@ -97,6 +104,23 @@ export function LocalSeoPageTemplate({ page }: { page: LocalSeoPage }) {
             />
             <div className="mt-8">
               <ServiceGrid services={relevantServices} size="lg" />
+            </div>
+
+            <h3 className="mt-12 font-display text-xl font-bold text-paper-100">Masz BMW? Popularne usługi — {page.city}</h3>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+              {bmwLinks.map((l) => (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  className="block rounded border border-ink-800 bg-ink-900 p-5 transition-colors hover:border-accent/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                >
+                  <p className="font-display text-base font-semibold text-paper-100">{l.title}</p>
+                  <p className="mt-1.5 text-sm text-paper-400">{l.text}</p>
+                  <span className="mt-2 inline-block text-sm font-semibold text-accent-light">
+                    Zobacz szczegóły <span aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              ))}
             </div>
           </Reveal>
         </Container>

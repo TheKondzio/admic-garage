@@ -17,12 +17,22 @@ import { pageMetadata } from "@/lib/seo";
 // realizacje w panelu pojawiają się tu bez redeployu.
 export const dynamic = "force-dynamic";
 
+// Opisy wpisywane w panelu bywają bardzo krótkie (40–80 znaków), a kilka
+// realizacji miało identyczny. Krótki opis uzupełniamy tytułem realizacji
+// (unikalnym) i informacją o firmie, żeby każdy wynik w Google miał pełny opis.
+function projectMetaDescription(title: string, description?: string): string {
+  const base = description?.trim() || "";
+  if (base.length >= 110) return base;
+  const lead = base ? `${base.replace(/\.?$/, ".")} ` : "";
+  return `${lead}Realizacja: ${title}. ADMIC GARAGE — kodowanie i multimedia z dojazdem, Kraków i okolice.`.slice(0, 160);
+}
+
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const project = await getPublishedProjectBySlug(params.slug);
   if (!project) return {};
   return pageMetadata({
     title: project.title,
-    description: project.description ?? `Realizacja ADMIC GARAGE: ${project.title}.`,
+    description: projectMetaDescription(project.title, project.description),
     path: `/realizacje/${project.slug}`,
     // Okładka realizacji jako obraz udostępniania (jeśli jest) — inaczej domyślny og-image.
     images: project.coverImage ? [{ url: project.coverImage, alt: getCoverAlt(project) }] : undefined,
@@ -81,9 +91,9 @@ export default async function ProjectPage({ params }: { params: { slug: string }
 
           {project.images && project.images.length > 0 && (
             <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3">
-              {project.images.map((image) => (
+              {project.images.map((image, i) => (
                 <div key={image.src} className="relative aspect-[4/3] overflow-hidden rounded border border-ink-800 bg-ink-900">
-                  <Image src={image.src} alt={image.alt} fill sizes="(min-width: 640px) 33vw, 50vw" className="object-cover" />
+                  <Image src={image.src} alt={image.alt || `${project.title} — zdjęcie ${i + 1}`} fill sizes="(min-width: 640px) 33vw, 50vw" className="object-cover" />
                 </div>
               ))}
             </div>
