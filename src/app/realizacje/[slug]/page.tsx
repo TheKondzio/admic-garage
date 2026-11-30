@@ -25,7 +25,10 @@ function projectMetaDescription(title: string, description?: string): string {
   const base = description?.trim() || "";
   if (base.length >= 110) return base;
   const lead = base ? `${base.replace(/\.?$/, ".")} ` : "";
-  return `${lead}Realizacja: ${title}. ADMIC GARAGE — kodowanie i multimedia z dojazdem, Kraków i okolice.`.slice(0, 160);
+  const full = `${lead}Realizacja: ${title}. ADMIC GARAGE — kodowanie z dojazdem, Kraków i okolice.`;
+  if (full.length <= 160) return full;
+  // Cięcie na granicy słowa, żeby Google nie pokazywał uciętego wyrazu.
+  return `${full.slice(0, full.lastIndexOf(" ", 157))}…`;
 }
 
 // Realizacja BMW linkuje do podstrony usługi, której dotyczy — przekazuje jej
