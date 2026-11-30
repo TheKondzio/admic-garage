@@ -199,20 +199,20 @@ export async function ServicePageTemplate({ service }: { service: Service }) {
                 </Reveal>
               )}
 
-              {service.landing && (
-                <Reveal>
+              {service.landings?.map((landing) => (
+                <Reveal key={landing.href}>
                   <Link
-                    href={service.landing.href}
+                    href={landing.href}
                     className="block rounded border border-ink-800 bg-ink-900 p-6 transition-colors hover:border-accent/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   >
-                    <p className="font-display text-lg font-semibold text-paper-100">{service.landing.title}</p>
-                    <p className="mt-2 text-sm leading-relaxed text-paper-400">{service.landing.description}</p>
+                    <p className="font-display text-lg font-semibold text-paper-100">{landing.title}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-paper-400">{landing.description}</p>
                     <span className="mt-3 inline-block text-sm font-semibold text-accent-light">
                       Zobacz szczegóły <span aria-hidden="true">→</span>
                     </span>
                   </Link>
                 </Reveal>
-              )}
+              ))}
 
               {related.length > 0 && (
                 <Reveal>

@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { IconPhone } from "@/components/ui/icons";
 import { IconCheck } from "@/components/landing/LandingIcons";
+import { Field, inputClasses, isPhone } from "@/components/landing/LeadFormFields";
 import { bmwLanding, bmwWhatsappHref } from "@/data/bmwLanding";
 import { site } from "@/data/site";
 import { trackConversion, trackEvent } from "@/lib/tracking";
@@ -53,11 +54,6 @@ export function isEmail(value: string) {
   return EMAIL_PATTERN.test(value.trim());
 }
 
-export function isPhone(value: string) {
-  const v = value.trim();
-  return /^\+?[\d\s()-]+$/.test(v) && v.replace(/\D/g, "").length >= 9;
-}
-
 export function validate(v: Values, consent: boolean, now = new Date()): Errors {
   const e: Errors = {};
   const year = Number(v.year.trim());
@@ -75,44 +71,6 @@ export function validate(v: Values, consent: boolean, now = new Date()): Errors 
   return e;
 }
 
-const inputClasses =
-  "w-full rounded border border-ink-700 bg-ink-950 px-3.5 py-3 text-base text-paper-100 placeholder:text-paper-500 focus:border-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40 sm:py-2.5 sm:text-sm aria-[invalid=true]:border-red-400";
-
-function Field({
-  id,
-  label,
-  optional,
-  hint,
-  error,
-  children,
-}: {
-  id: string;
-  label: string;
-  optional?: boolean;
-  hint?: string;
-  error?: string;
-  children: ReactNode;
-}) {
-  return (
-    <div>
-      <label htmlFor={id} className="mb-1.5 block text-sm font-medium text-paper-200">
-        {label}
-        {optional && <span className="ml-1.5 font-normal text-paper-500">(opcjonalnie)</span>}
-      </label>
-      {children}
-      {hint && !error && (
-        <p id={`${id}-hint`} className="mt-1.5 text-xs text-paper-500">
-          {hint}
-        </p>
-      )}
-      {error && (
-        <p id={`${id}-error`} className="mt-1.5 text-xs font-medium text-red-400">
-          {error}
-        </p>
-      )}
-    </div>
-  );
-}
 
 export function BmwLeadForm() {
   const [values, setValues] = useState<Values>(initialValues);

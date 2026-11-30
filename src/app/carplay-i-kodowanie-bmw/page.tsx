@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { SVGProps } from "react";
+import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { IconChevronDown, IconPhone, IconWhatsapp } from "@/components/ui/icons";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -373,6 +374,19 @@ export default async function BmwCarplayCodingPage() {
                 <h3 className={h3Class}>{coding.gearTitle}</h3>
                 <p className={`mt-2 ${bodyClass} text-paper-300`}>{coding.gearText}</p>
               </div>
+              <Link
+                href="/zdalne-odpalanie-bmw"
+                data-track="coding_remote_start"
+                className={`block ${cardOnDark} p-6 transition-colors hover:border-accent/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent`}
+              >
+                <p className={h3Class}>Zdalne odpalanie BMW (Remote Engine Start 1CR)</p>
+                <p className={`mt-2 ${bodyClass} text-paper-300`}>
+                  Uruchamianie silnika z fabrycznego kluczyka. Sprawdź, od czego zależy kompatybilność Twojego BMW.
+                </p>
+                <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-accent-light">
+                  Zobacz szczegóły <span aria-hidden="true">→</span>
+                </span>
+              </Link>
             </div>
           </Container>
         </section>

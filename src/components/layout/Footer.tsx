@@ -30,6 +30,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/zdalne-odpalanie-bmw" className="text-sm text-paper-500 hover:text-paper-200">
+                Zdalne odpalanie BMW
+              </Link>
+            </li>
           </ul>
         </div>
 
