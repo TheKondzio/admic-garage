@@ -42,8 +42,18 @@ export const remoteStartBmw = {
     ctaPrimary: "Sprawdź kompatybilność",
     ctaPhone: "Zadzwoń",
     note: "Najpierw sprawdzamy auto, potem ustalamy cenę.",
-    figureAlt:
-      "Schemat: fabryczny kluczyk BMW wysyła sygnał zdalnego uruchomienia silnika do samochodu",
+  },
+
+  // Film: public/videos/zdalne-odpalanie-bmw.mp4 (720x1280, 9,7 s).
+  video: {
+    src: "/videos/zdalne-odpalanie-bmw.mp4",
+    poster: "/videos/zdalne-odpalanie-bmw-poster.jpg",
+    title: "Zdalne odpalanie BMW z fabrycznego kluczyka",
+    description:
+      "Zdalne uruchomienie silnika BMW fabrycznym kluczykiem po aktywacji funkcji Remote Engine Start (1CR).",
+    caption: "Zdalne odpalanie BMW z fabrycznego kluczyka",
+    uploadDate: "2026-11-30",
+    duration: "PT10S",
   },
 
   about: {
