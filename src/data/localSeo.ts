@@ -24,6 +24,12 @@ export type LocalSeoPage = {
 // Lista miast była kilka razy korygowana na prośbę klienta — Oświęcim,
 // Zator i Bielsko-Biała zostały zastąpione Wieliczką, Myślenicami i Tarnowem.
 // Stare adresy przekierowują (next.config.mjs), żeby nic nie kończyło się 404.
+// W listopadzie 2026 doszły Andrychów, Oświęcim, Olkusz i Nowy Targ (Oświęcim
+// wrócił jako pełna podstrona; jego przekierowanie usunięto).
+//
+// Każde miasto ma własny wstęp i własne FAQ (położenie, trasa dojazdu), żeby
+// podstrony nie były kopiami różniącymi się tylko nazwą miasta — takie
+// strony Google traktuje jako „doorway pages” i obniża ich pozycje.
 
 export const localSeoPages: LocalSeoPage[] = [
   {
@@ -191,6 +197,118 @@ export const localSeoPages: LocalSeoPage[] = [
       {
         question: "Czy w Tarnowie obsługujecie inne marki niż BMW i MINI?",
         answer: "Tak — kodujemy też auta z grupy VAG oraz Mercedes-Benz, a detailing wykonujemy niezależnie od marki.",
+      },
+    ],
+  },
+  {
+    slug: "detailing-i-kodowanie-andrychow",
+    city: "Andrychów",
+    areaStatus: "po uzgodnieniu",
+    metaTitle: "Detailing i kodowanie samochodowe Andrychów",
+    metaDescription:
+      "Kodowanie samochodowe (BMW, MINI, VAG, Mercedes), CarPlay, zdalne odpalanie BMW i mycie detailingowe w Andrychowie. Dojazd do klienta z powiatu wadowickiego.",
+    heroTitle: "Detailing i kodowanie samochodowe w Andrychowie",
+    heroSubtitle: "Andrychów to ten sam powiat co nasza baza — dojeżdżamy pod wskazany adres.",
+    intro: [
+      "Andrychów leży w powiecie wadowickim, tak jak nasza baza w Kalwarii Zebrzydowskiej, więc to dla nas bliski kierunek. Dojazd ustalamy telefonicznie.",
+      "Na miejscu kodujemy auta (BMW, MINI, VAG, Mercedes-Benz), aktywujemy CarPlay i zdalne odpalanie BMW, a także wykonujemy mycie detailingowe z praniem tapicerki.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Andrychowa i okolic?",
+        answer: "Tak. Andrychów i okoliczne miejscowości obsługujemy z dojazdem. Termin ustalamy telefonicznie.",
+      },
+      {
+        question: "Czy w Andrychowie aktywujecie zdalne odpalanie BMW?",
+        answer: "Tak, jeśli Twoje BMW obsługuje funkcję Remote Engine Start (1CR). Najpierw sprawdzamy auto, potem ustalamy cenę.",
+      },
+      {
+        question: "Czy mogę połączyć kodowanie z myciem w jednej wizycie?",
+        answer: "Tak, jeśli zakres obu usług na to pozwala. Powiedz o tym przy pierwszym kontakcie.",
+      },
+    ],
+  },
+  {
+    slug: "detailing-i-kodowanie-oswiecim",
+    city: "Oświęcim",
+    areaStatus: "po uzgodnieniu",
+    metaTitle: "Detailing i kodowanie samochodowe Oświęcim",
+    metaDescription:
+      "Kodowanie samochodowe, aktywacja CarPlay, zdalne odpalanie BMW i mycie detailingowe w Oświęcimiu. Dojazd do klienta po uzgodnieniu terminu.",
+    heroTitle: "Detailing i kodowanie samochodowe w Oświęcimiu",
+    heroSubtitle: "Do Oświęcimia i okolic dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
+    intro: [
+      "Oświęcim to zachodni kierunek od naszej bazy w Kalwarii Zebrzydowskiej. Dojeżdżamy tu po uzgodnieniu terminu, obsługując też okoliczne miejscowości powiatu oświęcimskiego.",
+      "Najczęściej chodzi o kodowanie: aktywację ukrytych funkcji, Apple CarPlay i zdalne odpalanie BMW. Wykonujemy też mycie detailingowe i pranie tapicerki.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Oświęcimia?",
+        answer: "Tak, po wcześniejszym uzgodnieniu telefonicznym. Obsługujemy też okolice, np. Brzeszcze, Kęty czy Chełmek.",
+      },
+      {
+        question: "Czy przed przyjazdem wiadomo, co da się zakodować w moim aucie?",
+        answer: "W większości przypadków tak. Podaj markę, model i rocznik (najlepiej VIN), a sprawdzimy możliwości przed wizytą.",
+      },
+      {
+        question: "Czy dojazd do Oświęcimia wpływa na cenę?",
+        answer: "Warunki dojazdu ustalamy przy wycenie, zależnie od zakresu usługi i terminu.",
+      },
+    ],
+  },
+  {
+    slug: "detailing-i-kodowanie-olkusz",
+    city: "Olkusz",
+    areaStatus: "po uzgodnieniu",
+    metaTitle: "Detailing i kodowanie samochodowe Olkusz",
+    metaDescription:
+      "Kodowanie samochodowe, CarPlay, zdalne odpalanie BMW i mycie detailingowe w Olkuszu. Dojazd do klienta po uzgodnieniu terminu. ADMIC GARAGE.",
+    heroTitle: "Detailing i kodowanie samochodowe w Olkuszu",
+    heroSubtitle: "Do Olkusza dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
+    intro: [
+      "Olkusz leży na północny zachód od Krakowa. Dojeżdżamy tu po uzgodnieniu terminu, najlepiej z wyprzedzeniem, bo wizyty planujemy razem z innymi realizacjami w okolicy.",
+      "W zakresie mamy kodowanie samochodowe (BMW, MINI, VAG, Mercedes-Benz), aktywację CarPlay i zdalnego odpalania BMW oraz mycie detailingowe.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Olkusza?",
+        answer: "Tak, po wcześniejszym uzgodnieniu telefonicznym. Im wcześniej się odezwiesz, tym łatwiej zaplanować termin.",
+      },
+      {
+        question: "Czy obsługujecie miejscowości wokół Olkusza?",
+        answer: "Tak, np. Bukowno, Wolbrom czy Klucze. Dojazd ustalamy indywidualnie.",
+      },
+      {
+        question: "Jak przygotować się do wizyty?",
+        answer: "Podaj markę, model, rocznik i najlepiej VIN. Sprawdzimy, co da się aktywować, zanim przyjedziemy.",
+      },
+    ],
+  },
+  {
+    slug: "detailing-i-kodowanie-nowy-targ",
+    city: "Nowy Targ",
+    areaStatus: "po uzgodnieniu",
+    metaTitle: "Detailing i kodowanie samochodowe Nowy Targ",
+    metaDescription:
+      "Kodowanie samochodowe, CarPlay, zdalne odpalanie BMW i mycie detailingowe w Nowym Targu i na Podhalu. Dojazd do klienta po uzgodnieniu terminu.",
+    heroTitle: "Detailing i kodowanie samochodowe w Nowym Targu",
+    heroSubtitle: "Do Nowego Targu i na Podhale dojeżdżamy po wcześniejszym uzgodnieniu terminu.",
+    intro: [
+      "Nowy Targ to nasz kierunek na południe, przez Myślenice. Dojeżdżamy tu po uzgodnieniu terminu, łącząc wizyty z innymi realizacjami na Podhalu.",
+      "Na Podhalu szczególnie przydaje się zdalne odpalanie BMW, bo zimą wsiadasz do ogrzanego auta. Kodujemy też inne funkcje, aktywujemy CarPlay i wykonujemy mycie detailingowe.",
+    ],
+    faq: [
+      {
+        question: "Czy dojeżdżacie do Nowego Targu?",
+        answer: "Tak, po wcześniejszym uzgodnieniu telefonicznym. Obsługujemy też okolice, np. Rabkę-Zdrój czy Szaflary.",
+      },
+      {
+        question: "Czy zdalne odpalanie da się aktywować w każdym BMW?",
+        answer: "Nie. Zależy od generacji, silnika, wyposażenia i oprogramowania auta. Sprawdzamy to przed przyjazdem.",
+      },
+      {
+        question: "Jak długo trzeba czekać na termin?",
+        answer: "Przy dalszych lokalizacjach termin dopasowujemy do innych realizacji w okolicy. Odezwij się z wyprzedzeniem.",
       },
     ],
   },
