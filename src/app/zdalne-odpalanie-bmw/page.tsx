@@ -19,8 +19,7 @@ export const metadata: Metadata = pageMetadata({
   absoluteTitle: true,
   description: c.meta.description,
   path: c.path,
-  images: [{ ...defaultOgImage, alt: c.meta.ogAlt }],
-});
+  images: [{ ...defaultOgImage, alt: c.meta.ogAlt }],});
 
 // Service powiązany z LocalBusiness (AutoRepair) z layout.tsx przez @id.
 // Bez cen i ocen — nie ma ich na stronie.
@@ -35,6 +34,20 @@ const serviceJsonLd = {
   url: pageUrl,
   provider: { "@type": "AutoRepair", "@id": `${site.url}/#business`, name: site.name, url: site.url, telephone: site.phone },
   areaServed: site.serviceArea.areas.map((name) => ({ "@type": "Place", name })),
+};
+
+// VideoObject: pozwala Google pokazać film w wynikach wyszukiwania i w zakładce Wideo.
+const videoJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: c.video.title,
+  description: c.video.description,
+  thumbnailUrl: `${site.url}${c.video.poster}`,
+  contentUrl: `${site.url}${c.video.src}`,
+  uploadDate: c.video.uploadDate,
+  duration: c.video.duration,
+  width: 720,
+  height: 1280,
 };
 
 const faqJsonLd = {
@@ -62,69 +75,8 @@ const secondaryCta =
   "inline-flex min-h-[48px] items-center justify-center gap-2 rounded border border-ink-600 px-6 py-3 text-sm font-semibold tracking-wide text-paper-100 transition-colors hover:border-paper-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-paper-300";
 const inlineLink = "font-semibold text-accent-light underline-offset-2 hover:text-accent hover:underline";
 
-// Grafika hero jako inline SVG: zero dodatkowych żądań, brak wpływu na LCP/CLS,
-// ostra na każdym ekranie. Kluczyk → sygnał → sylwetka auta (bez logotypów marki).
-function HeroGraphic() {
-  return (
-    <svg viewBox="0 0 520 360" role="img" aria-label={c.hero.figureAlt} className="h-auto w-full">
-      <defs>
-        <linearGradient id="rs-body" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#262a33" />
-          <stop offset="1" stopColor="#111318" />
-        </linearGradient>
-        <radialGradient id="rs-glow" cx="0.5" cy="0.5" r="0.5">
-          <stop offset="0" stopColor="#2f6fed" stopOpacity="0.35" />
-          <stop offset="1" stopColor="#2f6fed" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-
-      <ellipse cx="330" cy="250" rx="200" ry="90" fill="url(#rs-glow)" />
-
-      {/* Sylwetka auta */}
-      <g transform="translate(150 150)">
-        <path
-          d="M18 92c-8 0-14-6-14-14v-16c0-8 5-14 13-16l54-12 46-30c8-5 17-8 27-8h86c11 0 21 4 29 11l36 33 42 8c11 2 19 11 19 22v18c0 8-6 14-14 14z"
-          fill="url(#rs-body)"
-          stroke="#3a3f4b"
-          strokeWidth="2"
-        />
-        <path d="M128 24l-36 24h88V18h-26c-10 0-18 2-26 6zM196 18v30h92l-30-26c-4-3-9-4-14-4z" fill="#0a0b0d" opacity="0.85" />
-        <path d="M330 62h20" stroke="#5b8ff9" strokeWidth="4" strokeLinecap="round" />
-        <path d="M14 66h14" stroke="#a7abb4" strokeWidth="4" strokeLinecap="round" opacity="0.6" />
-        <circle cx="92" cy="94" r="28" fill="#0a0b0d" stroke="#3a3f4b" strokeWidth="6" />
-        <circle cx="92" cy="94" r="10" fill="#262a33" />
-        <circle cx="300" cy="94" r="28" fill="#0a0b0d" stroke="#3a3f4b" strokeWidth="6" />
-        <circle cx="300" cy="94" r="10" fill="#262a33" />
-        {/* Spaliny/ciepło — znak pracującego silnika */}
-        <path d="M-4 84c-10-6-10-14 0-20M-18 84c-10-6-10-14 0-20" fill="none" stroke="#5b8ff9" strokeWidth="2.5" strokeLinecap="round" opacity="0.7" />
-      </g>
-
-      {/* Sygnał */}
-      <g fill="none" stroke="#5b8ff9" strokeWidth="3" strokeLinecap="round">
-        <path d="M128 112a40 40 0 0 1 28 28" opacity="0.9" />
-        <path d="M134 86a68 68 0 0 1 48 48" opacity="0.6" />
-        <path d="M140 60a96 96 0 0 1 68 68" opacity="0.35" />
-      </g>
-
-      {/* Kluczyk */}
-      <g transform="translate(40 120) rotate(-18)">
-        <rect x="0" y="0" width="76" height="118" rx="30" fill="#1a1d24" stroke="#3a3f4b" strokeWidth="2" />
-        <circle cx="38" cy="34" r="12" fill="#2f6fed" />
-        <path d="M33 34v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#f5f6f7" strokeWidth="2" />
-        <rect x="31" y="34" width="14" height="9" rx="2" fill="#f5f6f7" />
-        <circle cx="38" cy="66" r="9" fill="#262a33" stroke="#3a3f4b" />
-        <circle cx="38" cy="92" r="9" fill="#262a33" stroke="#3a3f4b" />
-      </g>
-
-      <text x="330" y="330" textAnchor="middle" fill="#8b909b" fontSize="14" fontFamily="system-ui, sans-serif">
-        Remote Engine Start · 1CR
-      </text>
-    </svg>
-  );
-}
-
 export default function RemoteStartBmwPage() {
-  const { hero, about, how, compat, process, why, contact } = c;
+  const { hero, video, about, how, compat, process, why, contact } = c;
 
   return (
     <PageShell>
@@ -162,10 +114,23 @@ export default function RemoteStartBmwPage() {
             <p className="mt-5 max-w-xl text-sm text-paper-500">{hero.note}</p>
           </div>
 
-          <figure className="enter-rise mx-auto w-full max-w-md lg:max-w-none">
-            <div className={`${cardOnDark} bg-ink-900/80 p-4 sm:p-6`}>
-              <HeroGraphic />
+          {/* preload="none": film (4,4 MB) pobiera się dopiero po kliknięciu, więc nie
+              obciąża LCP. Wymiary z aspect-ratio = brak przesunięć układu (CLS). */}
+          <figure className="mx-auto w-full max-w-[320px]">
+            <div className={`${cardOnDark} overflow-hidden p-2`}>
+              <video
+                src={video.src}
+                poster={video.poster}
+                width={720}
+                height={1280}
+                controls
+                playsInline
+                preload="none"
+                aria-label={video.title}
+                className="aspect-[9/16] h-auto w-full rounded-lg bg-ink-950 object-cover"
+              />
             </div>
+            <figcaption className="mt-3 text-center text-sm text-paper-500">{video.caption}</figcaption>
           </figure>
         </Container>
       </section>
@@ -380,6 +345,7 @@ export default function RemoteStartBmwPage() {
 
       <LandingTracking />
       <JsonLd data={serviceJsonLd} />
+      <JsonLd data={videoJsonLd} />
       <JsonLd data={faqJsonLd} />
     </PageShell>
   );
